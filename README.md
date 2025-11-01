@@ -1,16 +1,16 @@
-# week6
+# 🎬 Movie Explorer App
 
-A new Flutter project.
+A simple Flutter app that displays movies using **BLoC** state management and supports **light/dark themes** with a clean UI.
 
-## Getting Started
+## 🚀 Features
+- Fetch movies from an API with pagination.
+- View detailed info (poster, genres, rating, overview).
+- Toggle between **light** and **dark** theme.
+- Cached movies for better performance.
 
-This project is a starting point for a Flutter application.
+## 🧱 Tech Stack
+- Flutter
+- flutter_bloc
+- Dio
+- Shared Preferences (for caching)
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
